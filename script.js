@@ -6,4 +6,6 @@ const textElement = document.getElementById("text");
 textElement.addEventListener("click", () => {
     // スコアを1増やす
     score.textContent = parseInt(score.textContent) + 1;
+    // HTMLに反映
+    score.textContent = score.textContent;
 });
