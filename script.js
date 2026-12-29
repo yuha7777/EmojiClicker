@@ -1,7 +1,7 @@
 const emoji = document.getElementById('emoji');
 const EPDisplay = document.getElementById('EP');
 const EpSDisplay = document.getElementById('EpS');
-const SU1btn = document.getElementById('SU1btn');
+const SE1btn = document.getElementById('SE1btn');
 
 let EP = 0;
 let EpS = 0;
@@ -24,7 +24,7 @@ emoji.addEventListener('click', () => {
     emoji.classList.add('is-clicked');
 });
 
-SU1btn.addEventListener('click', () => {
+SE1btn.addEventListener('click', () => {
     EpS = Math.round((EpS + 0.1) * 10) / 10;
     updateEpS();
 });
