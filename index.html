@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Emoji Clicker</title>
+        <style>
+            #emoji {
+                display: inline-block;
+                font-size: 96px;
+                cursor: pointer;
+                user-select: none;
+                -webkit-user-select: none;
+                -webkit-tap-highlight-color: transparent;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Emoji Clicker</h1>
+        <p>絵文字をクリックしよう！</p>
+        <p id="score">スコア: 0</p>
+        <span id="emoji" role="button" tabindex="0" aria-label="絵文字をクリックしてスコアを増やす">😀</span>
+        <script src="script.js"></script>
+    </body>
+</html>
